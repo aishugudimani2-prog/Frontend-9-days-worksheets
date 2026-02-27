@@ -1,0 +1,12 @@
+.toppic{
+    /* background-image:url("https://www.datwebdigital.com/DWD/wp-content/uploads/2012/06/logo-design.jpg"); */
+
+    background-image: linear-gradient(rgb(211, 123, 152), rgb(160, 19, 189), rgb(218, 163, 163));
+    margin-top:40px;
+    height:30vh;
+    width:100%;
+    background-size: cover;
+    box-shadow: 20px 20px solid rgb(102, 100, 102);
+
+
+}

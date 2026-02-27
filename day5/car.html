@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=style, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .whitecar{
+        animation: whitecarddesign 1s ease-in-out infinite alternate;
+    }
+    @keyframes whitecarddesign{
+        0%{
+            transform: translate(0%);
+         
+        }
+            transfo
+        
+    }
+100%{
+    transform:translate(300%,0%);
+
+    }
+down
+.downcar{
+    animation: downcarddesign 1s ease-in-out infinite alternate;
+    }
+    @keyframes downcarddesign {
+        0%{
+            transform: translate(0%);
+        }
+        }
+        100%{
+            transform:translate(300%,70%);
+        }
+        
+    jump
+    jumpcar{
+        animation: jumpcarddesign 1s ease-in-out infinite alternate;
+    }
+    @keyframes jumpcarddesign{
+        0%{
+            transform: translate(0%);
+        }
+        100%{
+            transform: translate(300%,-70%);
+        }
+        }
+    
+
+
+</style>
+<body>
+    <img src="https://t3.ftcdn.net/jpg/17/28/51/62/360_F_1728516292_tJFn4obbrlmkKDpfeWhetRfik1NPppvI.jpg" alt="" style="height:40vh ; width:30vw;"class="whitecar">
+    <div>
+        <button onclick="jump()">jump</button>
+        <button onclick="normal()">normal</button>
+        <button onclick="down()">down</button>
+    </div>
+    <script>
+        let carimgelemet=document.getElementById("carid");
+        function jump(){
+             carimgelemet.classList.remove("whitecar")
+             carimgelemet.classList.remove("downcar")
+             carimgelemet.classList.add("jumpcar")
+        }
+        function normal(){
+            carimgelemet.classList.add("whitecar")
+            carimgelemet.classList.remove("whitecar")
+            carimgelemet.classList.remove("jumpcar")
+        }
+        function Down(){
+            carimgelemet.classList.remove("whitecar")
+            carimgelemet.classList.add("downcar")
+            carimgelemet.classList.remove("jumpcar")
+        }
+    </script>
+</body>
+</html>

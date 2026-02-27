@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frontend Cards UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#111;
+  display:flex;
+  justify-content:center;
+}
+
+.container{
+  width:360px;
+}
+
+/* ===== COMMON CARD ===== */
+.card{
+  position:relative;
+  margin:20px 0;
+  border-radius:10px;
+  overflow:hidden;
+  color:#fff;
+  box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+
+/* ===== TODOLIST CARD ===== */
+.todo{
+  background:url("https://images.unsplash.com/photo-1519681393784-d120267933ba") center/cover no-repeat;
+  padding:30px 20px;
+  text-align:center;
+}
+
+.todo h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.todo p{
+  font-size:14px;
+  margin:10px 0;
+}
+
+.todo .btn{
+  background:orange;
+  border:none;
+  padding:10px 25px;
+  margin-top:15px;
+  color:#fff;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:4px;
+}
+
+/* ===== CHAT CARD ===== */
+.chat{
+  background:#1f2933;
+  padding-bottom:15px;
+}
+
+.chat-header{
+  background:#2b3a47;
+  text-align:center;
+  padding:12px;
+  font-weight:bold;
+}
+
+.message{
+  padding:10px;
+  margin:10px;
+  border-radius:8px;
+  width:80%;
+  font-size:14px;
+}
+
+.left{
+  background:#4b5563;
+}
+
+.right{
+  background:#38bdf8;
+  margin-left:auto;
+}
+
+/* ===== FOOD CARD ===== */
+.food{
+  background:#f6c177;
+  color:#222;
+}
+
+.food img{
+  width:100%;
+  display:block;
+}
+
+.food-content{
+  padding:20px;
+}
+
+.food button{
+  margin-top:10px;
+  padding:10px 20px;
+  border:none;
+  background:#fff;
+  border-radius:8px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- CARD 1 : TODOLIST -->
+  <div class="card todo">
+      <h1>Todolist</h1>
+      <p>Each day I will accomplish one thing on my todo list.</p>
+      <h3>Read a Book</h3>
+      <p>I don't think that the human race will survive the next thousand years...</p>
+      <button class="btn">Start</button>
+      <p style="font-size:12px;margin-top:10px;">Don't skip Introduction</p>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    </div>
+
+  <!-- CARD 2 : CHAT -->
+  <div class="card chat">
+      <div class="chat-header">Rahul</div>
+
+      <div class="message right">Hello Rahul, how are you?</div>
+      <div class="message left">Hi Varakumar, I am good. How about you?</div>
+      <div class="message right">I'm fine. I published my website recently</div>
+      <div class="message left">Oh great! Can you send me the URL?</div>
+      <div class="message right">https://varakumar.ccbp.tech</div>
+      <div class="message left">Awesome! Where did you learn?</div>
+      <div class="message right">NxtWave CCBP 4.0 Program</div>
+  </div>
+;.
+  <!-- CARD 3 : FOOD -->
+  <div class="card food">
+      <img src="https://images.unsplash.com/photo-

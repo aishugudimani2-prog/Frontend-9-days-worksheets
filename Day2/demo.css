@@ -1,0 +1,42 @@
+.main-heading{
+    color: rgb(190, 119, 238);
+    text-align: center;
+    padding: 20px;
+    border: 20px;
+    border-radius: 10px;
+    background-color: aqua;
+}
+   
+.button-style{
+    text-align: center;
+    background-color: rgb(204, 233, 124);
+    color: black;
+}
+
+
+.button-1{
+    margin-top: 20px;
+    padding: 7px;
+    border: 10px;
+}
+
+.bg-image{
+    background-image:url("https://th.bing.com/th/id/OIP.uYex4cRkuaP0v0qQgv59IwHaES?w=268&h=180&c=7&r=0&o=7&cb=defcache2&pid=1.7&rm=3&defcache=1") ;
+    height: 40vh;
+    text-align:top;
+    background-size: cover;
+    color: rgb(243, 243, 243);
+    padding-top: 30px;
+    font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
